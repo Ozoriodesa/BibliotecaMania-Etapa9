@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BibliotecaMania — Sistema de cadastro</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body class="paper-bg" data-page="menu">
+
+  <main class="menu-main">
+    <div class="page-card menu-card">
+      <span class="page-eyebrow">BibliotecaMania</span>
+      <h1 class="menu-title">Sistema de cadastro</h1>
+      <p class="menu-sub">Escolha o que você quer gerenciar.</p>
+
+      <div class="menu-grid">
+        <a class="menu-tile" href="cadastro-livros.html">
+          <svg class="menu-tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17.5A2.5 2.5 0 0 1 17.5 22H6.5A2.5 2.5 0 0 1 4 19.5v-15Z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M8 7h8M8 10.5h6"/></svg>
+          <span class="menu-tile-label">Livros</span>
+          <span class="menu-tile-desc">Cadastrar e consultar o acervo</span>
+        </a>
+
+        <a class="menu-tile" href="cadastro-clientes.html">
+          <svg class="menu-tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"/></svg>
+          <span class="menu-tile-label">Clientes</span>
+          <span class="menu-tile-desc">Cadastrar e consultar leitores</span>
+        </a>
+
+        <a class="menu-tile" href="emprestimos.html">
+          <svg class="menu-tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h6l2-3 2 6 2-3h6"/><rect x="3" y="4.5" width="18" height="15" rx="2"/></svg>
+          <span class="menu-tile-label">Empréstimos</span>
+          <span class="menu-tile-desc">Registrar e consultar empréstimos</span>
+        </a>
+      </div>
+
+      <div class="menu-exit">
+        <button type="button" class="btn btn-outline" data-action="logout">Sair</button>
+      </div>
+    </div>
+  </main>
+
+<script src="js/nav.js"></script>
+</body>
+</html>

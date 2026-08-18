@@ -1,0 +1,33 @@
+/* =========================================================
+   BibliotecaMania — relatorios.css
+   Tweaks specific to Relatório de empréstimos
+   ========================================================= */
+
+.search-bar{
+  display:flex;
+  align-items:flex-end;
+  gap: 14px;
+  margin-bottom: 22px;
+  flex-wrap:wrap;
+}
+.search-bar .field{ flex:1; min-width:220px; margin-bottom:0; }
+
+.col-id{ width: 64px; }
+.col-data{ width: 150px; }
+
+.status-pill{
+  display:inline-block;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.03em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.status-pill.status-atraso{
+  background: var(--color-danger-tint);
+  color: var(--color-danger);
+}
+.status-pill.status-ok{
+  background: var(--color-sage-tint);
+  color: var(--color-sage);
+}

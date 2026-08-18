@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BibliotecaMania — Login</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+
+  <main class="login-card">
+    <p class="login-logo">Biblioteca<em>Mania</em></p>
+    <p class="login-tagline">Faça seu login</p>
+
+    <div class="login-alert" id="login-alert" role="alert"></div>
+
+    <form id="login-form" class="login-form" novalidate>
+      <div class="field">
+        <label for="usuario">Usuário</label>
+        <input type="text" id="usuario" name="usuario" autocomplete="username" placeholder="Digite seu usuário">
+        <span class="field-error" id="usuario-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" autocomplete="current-password" placeholder="Digite sua senha">
+        <span class="field-error" id="senha-error"></span>
+      </div>
+
+      <button type="button" id="btn-entrar" class="btn btn-primary login-submit">Entrar</button>
+    </form>
+
+    <p class="login-hint">
+      Protótipo de front-end sem back-end conectado. Use o acesso de demonstração:
+      usuário <code>admin</code> e senha <code>1234</code>.
+    </p>
+  </main>
+
+<script>
+  document.getElementById('btn-entrar').addEventListener('click', function() {
+    const usuario = document.getElementById('usuario').value.trim();
+    const senha = document.getElementById('senha').value.trim();
+    const alertBox = document.getElementById('login-alert');
+
+    if (usuario === 'admin' && senha === '1234') {
+      // Salva exatamente a chave que o auth.js valida no menu.html
+      sessionStorage.setItem('bm_logged_user', usuario);
+      
+      window.location.href = 'menu.html';
+    } else {
+      if (alertBox) {
+        alertBox.textContent = 'Usuário ou senha inválidos.';
+        alertBox.style.display = 'block';
+      } else {
+        alert('Usuário ou senha inválidos.');
+      }
+    }
+  });
+</script>
+</body>
+</html>

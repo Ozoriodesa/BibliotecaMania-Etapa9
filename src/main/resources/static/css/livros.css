@@ -1,0 +1,33 @@
+/* =========================================================
+   BibliotecaMania — livros.css
+   Tweaks specific to Cadastro de livros / Livros cadastrados
+   ========================================================= */
+
+.editing-banner{
+  display:none;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background: var(--color-primary-tint);
+  border: 1px solid rgba(122,42,46,.25);
+  color: var(--color-primary-dark);
+  font-size: .84rem;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 22px;
+}
+.editing-banner.is-visible{ display:flex; }
+.editing-banner strong{ font-weight:700; }
+
+.search-bar{
+  display:flex;
+  align-items:flex-end;
+  gap: 14px;
+  margin-bottom: 22px;
+  flex-wrap:wrap;
+}
+.search-bar .field{ flex:1; min-width:220px; margin-bottom:0; }
+.search-bar .btn-row{ padding-bottom: 1px; }
+
+.col-id{ width: 64px; }
+.col-ano{ width: 90px; }
